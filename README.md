@@ -1,11 +1,23 @@
 # Base44-Python
-Learning repository for exploring Base44 + Python + viewing my iOS app.
-For any help or issues please visit the following websites for help with python or pyodide running the python code.
-Python: https://www.python.org/
-Pyodide: https://pyodide.org/
-Base44: https://base44.com/ 
-NOTE: No support, questions, help, contact, or discussions can be handled internally in this website or github repository in any way or through the creator — they must be handled externally through the Pyodide website, the Python website or the Base44 website. Documentation is on Python and Pyodide website. This project and website does not have documentation as documentation is on Python and Pydodide website.
 
-Here is my Base44 profile: https://app.base44.com/@base44-10b2b300c941
+This is a learning repository for exploring Python, Base44, and Pyodide.
 
-I am working on an iOS app called Apple Intelligence Assistant which uses Apple Intelligence models and provides full AI functionality while remaining strictly local only with no private cloud compute meaning that data always stays on you device and never leaves unless you enable iCloud or iCloud backup for this app. This app also features the Python studio website fully embedded as a feature.
+For help with Python or running code with Pyodide, visit:
+
+- [Python](https://www.python.org/)
+- [Pyodide](https://pyodide.org/)
+- [Base44](https://base44.com/)
+
+**Support:** Support, questions, help, contact, and discussions are not handled in this repository or by the creator. Please use the external resources above.
+
+My Base44 profile: https://app.base44.com/@base44-10b2b300c941
+
+## Apple Intelligence Assistant
+
+I am developing an iOS app called **Apple Intelligence Assistant**. It uses Apple Intelligence models to provide AI functionality while keeping processing strictly local and avoiding private cloud compute.
+
+## Copyright and License
+
+No license is provided for this repository. Copyright applies to its original material, which belongs to KP-Dev-10 unless otherwise stated. No permission is granted to use, copy, modify, or redistribute this repository’s content beyond rights provided by applicable law or with the copyright holder’s permission.
+
+Third-party names, trademarks, and materials remain the property of their respective owners.
