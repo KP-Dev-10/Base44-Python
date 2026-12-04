@@ -18,6 +18,6 @@ I am developing an iOS app called **Apple Intelligence Assistant**. It uses Appl
 
 ## Copyright and License
 
-No license is provided for this repository. Copyright applies to its original material, which belongs to KP-Dev-10 unless otherwise stated. No permission is granted to use, copy, modify, or redistribute this repository’s content beyond rights provided by applicable law or with the copyright holder’s permission.
+No license is provided for this repository as also clarified in repository. Copyright applies to its original material, which belongs to KP-Dev-10 unless otherwise stated. No permission is granted to use, copy, modify, or redistribute this repository’s content beyond rights provided by applicable law or with the copyright holder’s permission.
 
 Third-party names, trademarks, and materials remain the property of their respective owners.
