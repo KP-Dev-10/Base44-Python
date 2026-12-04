@@ -8,4 +8,4 @@ NOTE: No support, questions, help, contact, or discussions can be handled intern
 
 Here is my Base44 profile: https://app.base44.com/@base44-10b2b300c941
 
-I am also working on an iOS app called Apple Intelligence Assistant which uses Apple Intelligence models and provides full ai functionality while remaining strictly local only with no private cloud compute meaning that data always stays on you device and never leaves unless you enable icloud or icloud backup for this app. This app also features the Python studio website fully embedded as an extra.
+I am also working on an iOS app called Apple Intelligence Assistant which uses Apple Intelligence models and provides full AI functionality while remaining strictly local only with no private cloud compute meaning that data always stays on you device and never leaves unless you enable iCloud or iCloud backup for this app. This app also features the Python studio website fully embedded as a feature.
