@@ -11,6 +11,7 @@ For help with Python or running code with Pyodide, visit:
 **Support:** Support, questions, help, contact, and discussions are not handled in this repository or by the creator. Please use the external resources above.
 
 Python Studio URL: https://code-pilot-python.base44.app
+
 My Base44 profile: https://app.base44.com/@base44-10b2b300c941
 
 # Apple Intelligence Assistant
