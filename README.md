@@ -16,7 +16,7 @@ My Base44 profile: https://app.base44.com/@base44-10b2b300c941
 
 # Apple Intelligence Assistant
 
-I am developing an iOS app called **Apple Intelligence Assistant** using Xcode. It uses Apple Intelligence models to provide AI functionality while keeping processing strictly local. This is a snapshot of the core chat screen of the iOS app.
+I am developing an iOS app called **Apple Intelligence Assistant** using Xcode. It uses Apple Intelligence models to provide AI functionality while keeping processing strictly local and private. This is a snapshot of the core chat screen of the iOS app.
 
 <img width="769" height="712" alt="image" src="https://github.com/user-attachments/assets/c981bf28-c219-43a6-8e65-2dba95b5c737" />
 
