@@ -1,3 +1,4 @@
+# Pyodide based Python Flappy Bird Game
 import pygame
 import random
 import math
