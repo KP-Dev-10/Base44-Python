@@ -1,6 +1,6 @@
 # Base44-Python
 
-This is a learning repository for exploring Python, Base44, and Pyodide.
+This is a learning repository for exploring Python, Base44, iOS apps and Pyodide.
 
 For help with Python or running code with Pyodide, visit:
 
