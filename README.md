@@ -2,6 +2,8 @@
 
 This is a learning repository for exploring Python, Base44, iOS apps and Pyodide.
 
+There are lots of python code examples that can be used for learning.
+
 For help with Python or running code with Pyodide, visit:
 
 - [Python](https://www.python.org/)
