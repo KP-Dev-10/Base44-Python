@@ -18,7 +18,7 @@ My Base44 profile: https://app.base44.com/@base44-10b2b300c941
 
 # Apple Intelligence Assistant
 
-I am developing an iOS app called **Apple Intelligence Assistant** using Xcode. It uses Apple Intelligence models to provide AI functionality while keeping processing strictly local and private and it uses the latest iOS frameworks and Apple Intelligence (maintained by iOS). A new Study Coach feature has been added on to move app away from a simply ai chat app. This is a snapshot of the core chat screen of the iOS app.
+I am developing an iOS app called **Apple Intelligence Assistant** using Xcode. It uses Apple Intelligence models to provide AI functionality while keeping processing strictly local and private and it uses the latest iOS frameworks and Apple Intelligence (maintained by iOS). A new Study Coach feature has been added on to move app away from a simply ai chat app and to make this app be useful for study. This is a snapshot of the core chat screen of the iOS app.
 
 <img width="777" height="723" alt="image" src="https://github.com/user-attachments/assets/338c0f24-b7cb-48ba-a1be-ca8a7295b15c" />
 
