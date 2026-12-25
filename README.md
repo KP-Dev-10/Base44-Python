@@ -24,7 +24,8 @@ I am developing an iOS app called **Apple Intelligence Assistant** using Xcode. 
 
 <img width="779" height="724" alt="image" src="https://github.com/user-attachments/assets/81fe16f1-1412-42ed-86fe-2a9ebce85b50" />
 
-<img width="1023" height="769" alt="image" src="https://github.com/user-attachments/assets/fc2ddd44-7863-4f3f-a890-c2a95308b32b" />
+<img width="1022" height="769" alt="image" src="https://github.com/user-attachments/assets/2dc5686b-4349-4d1f-be43-9d658f049e31" />
+
 
 
 
